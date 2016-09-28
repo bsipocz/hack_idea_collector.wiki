@@ -8,7 +8,7 @@ This is the first try on collecting hack ideas which come up during the year wit
 | Create [staralt](http://catserver.ing.iac.es/staralt/) astroplan web api, or extend the current [herokuapp](http://astroplan.herokuapp.com/) made during pyastro16. |  twitter [thread1](https://twitter.com/eteq/status/780525442822529024) |
 | Make a collection of institutional users of Astropy, and research groups | twitter [thread1](https://twitter.com/drarnakarick/status/780183774483009536) |
 
-# Removed hack ideas
+# Solved/removed hack ideas
 
 | Hack idea | Link(s) to discussion(s) | Reason for removal |
 | --------- | ------------------------ | ------------------ |
